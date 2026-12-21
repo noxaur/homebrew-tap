@@ -1,6 +1,6 @@
 cask "media-overlay" do
-  version "0.1.66"
-  sha256 "9fb43d7f584d7f0509b7dc4c552eff7607862b5c246f3d43becd24e4080bf35c"
+  version "0.1.67"
+  sha256 "a12273ff5936734f4fd8784b6cebe3ca93e09014d3ea25780a14941a9fb2a4aa"
 
   url "https://github.com/noxaur/media-overlay/releases/download/v#{version}/MediaOverlay.zip"
   name "Media Overlay"
